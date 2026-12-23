@@ -33,12 +33,16 @@ nav ul {
   margin: 0;
   padding: 0;
 }
-#aboutUs-Title{
-  font-size:clamp(20%, 150%, 300%);
+
+#aboutUs-Title {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
 }
-#aboutdes{
-  font-size:clamp(20, 150%, 300%);
+
+#aboutdes {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.6;
 }
+
 .NavButton {
   transition: color 0.2s ease, transform 0.2s ease;
 }
@@ -76,8 +80,7 @@ section {
   align-items: center;
   gap: 2rem;
   padding: 2rem 0;
-  border-color: #ffffffe4;
-  border-width:10%;
+  border-bottom: 1px solid #ffffffe4;
 }
 
 .card-text {
@@ -86,11 +89,13 @@ section {
   justify-content: center;
   align-items: flex-start;
   padding: 1rem;
-  font-size:clamp(20%, 60%, 100%)
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+  line-height: 1.5;
 }
 
-#Description{
-  font-size: 150%;
+#Description {
+  font-size: 1.05rem;
+  line-height: 1.55;
 }
 
 #EmailSend {
@@ -127,9 +132,8 @@ section {
   color: #2E2A27;
   box-sizing: border-box;
   padding: 3rem 4rem;
-  width:clamp(60%, 100%, 130%,);
+  width: 100%;
   z-index: 3;
-  
 }
 
 #home {
@@ -137,16 +141,23 @@ section {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
   color: #fed582;
   text-align: center;
-  padding: 0 2rem;
+  padding: 6rem 2rem 2rem;
+  box-sizing: border-box;
 }
 
 #FeaturedTitle {
   text-align: center;
   font-size: 2rem;
   margin-bottom: 1rem;
+}
+
+#Write {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 footer {
@@ -158,3 +169,75 @@ footer {
   z-index: 3;
 }
 
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1rem;
+  }
+
+  section {
+    scroll-margin-top: 130px;
+  }
+
+  #home {
+    padding: 7rem 1.25rem 2.5rem;
+  }
+
+  #ContentSheet {
+    padding: 2rem 1.25rem;
+  }
+
+  .icard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem 0;
+  }
+
+  .icard:nth-child(odd) {
+    flex-direction: column-reverse;
+  }
+
+  .card-text {
+    padding: 0;
+    width: 100%;
+  }
+
+  .showcase {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #consultation-form input[type="text"],
+  #consultation-form input[type="email"],
+  #Write {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+#home h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+#home p {
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+}
+
+.card-text h3 {
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  margin: 0 0 0.5rem;
+}
+
+.NavText,
+nav a {
+  font-size: 1rem;
+}
