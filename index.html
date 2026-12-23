@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoration Studios on Sheridan | Home Boutique &amp; Interior Design</title>
+  <link rel="stylesheet" href="RS.css">
+</head>
+<body>
+  <div class="parallax_layer" id="bgFilter"></div>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNPnwaJWOT9Ios6wzCGAp5i8IOEiJtG6-RdcAsQ3scXN8osEhIiM2FFms&s=10" id="bgimage" alt="">
+
+  <!-- Header: Logo, Business Name, and Navigation Tabs -->
+  <header>
+    <div class="brand">
+      <a href="#home">
+        <img id="rslogo" src="RSL.png" alt="Restoration Studios on Sheridan Logo">
+      </a>
+    </div>
+
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li class="NavButton"><a href="#home" class="NavText">Home</a></li>
+        <li class="NavButton"><a href="#collections" class="NavText">Collections</a></li>
+        <li class="NavButton"><a href="#design-services" class="NavText">Design</a></li>
+        <li class="NavButton"><a href="#events" class="NavText">Events</a></li>
+        <li class="NavButton"><a href="#visit" class="NavText">Hours</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Banner -->
+    <section id="home">
+      <h1>Curated Vintage, French Country &amp; Shabby Chic Home Decor</h1>
+      <p>One-of-a-kind home accents and onsite interior design consultations in Peoria, Illinois.</p>
+      <a href="#design-services">Book a Consultation</a>
+    </section>
+
+    <div class="parallax_layer" id="ContentSheet">
+      <!-- Featured Merchandise / Collections -->
+       <section id="about-us">
+        <h2 id="aboutUs-Title">
+            About Us
+        </h2>
+        <p id="aboutdes">
+          We are a local business located in the heart of Peoria and founded in 2012.
+          For years, our in-house team has been restoring and designing vintage and classic one-of-a-kind furniture for local homes.
+          From antique dressers to classic table sets, we can polish or provide a soothing feeling of satisfaction and nostalgia when we restore 
+          family heirlooms or help you find your next favorite centerpiece. 
+          Feel free to stop by for a look at our storefront.
+        </p>
+       </section>
+      <section id="collections">
+        <h2 id="FeaturedTitle">Featured Collections</h2>
+        <div class="gallery-grid">
+          <article class="icard">
+            <div class="card-text">
+              <h3>Restored Furniture</h3>
+              <p id='Description'>
+                Hand-picked vintage tables, chairs, and accent pieces. We treat furniture and restore it with care.
+                Doing the best to restore and magnify its beauty.
+              </p>
+            </div>
+            <img class="showcase" src="FurnitureRestore.png" alt="Vintage Furniture Piece">
+          </article>
+
+          <article class="icard">
+            <img class="showcase" src="frenchstyle.png" alt="French Country Decor">
+            <div class="card-text">
+              <h3 class="iheader" id="FBold">French Country Accents</h3>
+              <p id="Description">Timeless lamps, mirrors, and tabletop decor. We provide them so that you can find what you need.</p>
+            </div>
+          </article>
+
+          <article class="icard">
+            <div class="card-text">
+              <h3 class="iheader">Seasonal Finds</h3>
+              <p class="seasonal" id="Description">We Rotate home goods curated throughout the year. So whever you want something 
+                new to check out and add to your home, we'll have something to consider. </p>
+            </div>
+            <img class="showcase" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo8zxYRXZeXnDNB874ujFsUcs0drMrGWoq__PlU17lkVyz3YxhXbEQBl4&s=10" alt="Seasonal Home Goods">
+          </article>
+        </div>
+      </section>
+
+      <!-- Interior Design Services -->
+      <section id="design-services">
+        <h2>Interior Design Consultations</h2>
+        <p>Work with Lori and our creative design team to refresh a single room or style your entire home.</p>
+        <form id="consultation-form" method="POST">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <br>
+          <label for="Write">Tell us about your space</label>
+          <br>
+          <textarea id="Write" name="messageBox" rows="4" required></textarea>
+          <br>
+          <button id="EmailSend" type="submit">Request Consultation</button>
+        </form>
+      </section>
+
+      <!-- Pop-Up Vendors & Market Events -->
+      <section id="events">
+        <h2>Upcoming Pop-Ups &amp; Markets</h2>
+        <article class="event-item">
+          <h3>Seasonal Local Vendor Market</h3>
+          <p>Join us in-store for guest artisans, refreshments, and new arrivals.</p>
+        </article>
+      </section>
+
+      <!-- Location & Hours -->
+      <section id="visit">
+        <h2>Visit the Boutique</h2>
+        <address>
+          929 N Sheridan Rd<br>
+          Peoria, IL 61606<br>
+          <a href="tel:3094724096">(309) 472-4096</a>
+        </address>
+        <ul>
+          <li><strong>Tuesday – Friday:</strong> 12:00 PM – 5:00 PM</li>
+          <li><strong>Saturday:</strong> 11:00 AM – 5:00 PM</li>
+          <li><strong>Sunday – Monday:</strong> Closed</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Restoration Studios on Sheridan. All rights reserved.</p>
+    <p>929 N Sheridan Rd, Peoria, IL 61606 | (309) 472-4096</p>
+  </footer>
+
+  <script src="email.js"></script>
+</body>
+</html>
+
